@@ -1,5 +1,5 @@
 # PO-CONTEXT — Halvy Live Progress Snapshot
-_Generated: 2026-12-15 04:11 UTC — do not edit manually_
+_Generated: 2026-12-21 17:22 UTC — do not edit manually_
 
 ---
 
